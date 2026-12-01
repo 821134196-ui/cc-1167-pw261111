@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="870" viewBox="0 0 920 870" font-family="ui-sans-serif,system-ui,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="700" fill="#1f2937">队列时间对比（毫秒，均值，跨轮聚合）</text>
+<rect x="640" y="20" width="14" height="14" fill="#2563eb"/><text x="660" y="32" font-size="12" fill="#374151">high-mux</text><rect x="740" y="20" width="14" height="14" fill="#f59e0b"/><text x="760" y="32" font-size="12" fill="#374151">tiered</text>
+<text x="24" y="82" font-size="13" fill="#111827">baseline</text>
+<line x1="200" y1="100" x2="820" y2="100" stroke="#e5e7eb"/>
+<rect x="200" y="60" width="14.7" height="26" rx="4" fill="#2563eb"/>
+<text x="220.7" y="78" font-size="12" fill="#374151">3.23 ms (P95 12.43)</text>
+<rect x="200" y="94" width="21.5" height="26" rx="4" fill="#f59e0b"/>
+<text x="227.5" y="112" font-size="12" fill="#374151">4.72 ms (P95 17.03)</text>
+<text x="24" y="232" font-size="13" fill="#111827">cancel</text>
+<line x1="200" y1="250" x2="820" y2="250" stroke="#e5e7eb"/>
+<rect x="200" y="210" width="3.6" height="26" rx="4" fill="#2563eb"/>
+<text x="209.6" y="228" font-size="12" fill="#374151">0.79 ms (P95 0.86)</text>
+<rect x="200" y="244" width="45.3" height="26" rx="4" fill="#f59e0b"/>
+<text x="251.3" y="262" font-size="12" fill="#374151">9.95 ms (P95 40.49)</text>
+<text x="24" y="382" font-size="13" fill="#111827">mixed_stress</text>
+<line x1="200" y1="400" x2="820" y2="400" stroke="#e5e7eb"/>
+<rect x="200" y="360" width="3.8" height="26" rx="4" fill="#2563eb"/>
+<text x="209.8" y="378" font-size="12" fill="#374151">0.84 ms (P95 6.09)</text>
+<rect x="200" y="394" width="3.9" height="26" rx="4" fill="#f59e0b"/>
+<text x="209.9" y="412" font-size="12" fill="#374151">0.86 ms (P95 5.61)</text>
+<text x="24" y="532" font-size="13" fill="#111827">priority</text>
+<line x1="200" y1="550" x2="820" y2="550" stroke="#e5e7eb"/>
+<rect x="200" y="510" width="620.0" height="26" rx="4" fill="#2563eb"/>
+<text x="826.0" y="528" font-size="12" fill="#374151">136.04 ms (P95 277.81)</text>
+<rect x="200" y="544" width="618.2" height="26" rx="4" fill="#f59e0b"/>
+<text x="824.2" y="562" font-size="12" fill="#374151">135.65 ms (P95 267.25)</text>
+<text x="24" y="682" font-size="13" fill="#111827">proto_err</text>
+<line x1="200" y1="700" x2="820" y2="700" stroke="#e5e7eb"/>
+<rect x="200" y="660" width="12.4" height="26" rx="4" fill="#2563eb"/>
+<text x="218.4" y="678" font-size="12" fill="#374151">2.72 ms (P95 9.81)</text>
+<rect x="200" y="694" width="201.6" height="26" rx="4" fill="#f59e0b"/>
+<text x="407.6" y="712" font-size="12" fill="#374151">44.24 ms (P95 175.33)</text>
+</svg>

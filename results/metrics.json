@@ -1,0 +1,2216 @@
+{
+  "rows": [
+    {
+      "scenario": "baseline",
+      "pool": "high-mux",
+      "rounds": 3,
+      "requests": 40,
+      "done": 40,
+      "cancelled": 0,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 0,
+      "conns_created": 1,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 3.23,
+      "queue_p95_ms": 12.43,
+      "queue_max_ms": 13.1,
+      "wall_ms": 194.63,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 3.23,
+      "all_pass": true
+    },
+    {
+      "scenario": "baseline",
+      "pool": "tiered",
+      "rounds": 3,
+      "requests": 40,
+      "done": 40,
+      "cancelled": 0,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 0,
+      "conns_created": 4,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 4.72,
+      "queue_p95_ms": 17.03,
+      "queue_max_ms": 18.91,
+      "wall_ms": 202.33,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 4.72,
+      "all_pass": true
+    },
+    {
+      "scenario": "cancel",
+      "pool": "high-mux",
+      "rounds": 3,
+      "requests": 32,
+      "done": 21,
+      "cancelled": 11,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 11,
+      "conns_created": 1,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 0.79,
+      "queue_p95_ms": 0.86,
+      "queue_max_ms": 0.89,
+      "wall_ms": 179.93,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 0.78,
+      "all_pass": true
+    },
+    {
+      "scenario": "cancel",
+      "pool": "tiered",
+      "rounds": 3,
+      "requests": 32,
+      "done": 21,
+      "cancelled": 11,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 9,
+      "conns_created": 4,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 9.95,
+      "queue_p95_ms": 40.49,
+      "queue_max_ms": 132.1,
+      "wall_ms": 294.61,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 9.95,
+      "all_pass": true
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "high-mux",
+      "rounds": 3,
+      "requests": 36,
+      "done": 34,
+      "cancelled": 2,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 19.333333333333332,
+      "rst_sent": 2,
+      "conns_created": 2,
+      "conns_killed": 1,
+      "blast_radius": 19.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 0.84,
+      "queue_p95_ms": 6.09,
+      "queue_max_ms": 8.35,
+      "wall_ms": 131.97,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 0.84,
+      "all_pass": true
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "tiered",
+      "rounds": 3,
+      "requests": 36,
+      "done": 34,
+      "cancelled": 2,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 7.0,
+      "rst_sent": 2,
+      "conns_created": 5,
+      "conns_killed": 1,
+      "blast_radius": 7.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 0.86,
+      "queue_p95_ms": 5.61,
+      "queue_max_ms": 11.65,
+      "wall_ms": 128.88,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 0.86,
+      "all_pass": true
+    },
+    {
+      "scenario": "priority",
+      "pool": "high-mux",
+      "rounds": 3,
+      "requests": 72,
+      "done": 72,
+      "cancelled": 0,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 0,
+      "conns_created": 1,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 136.04,
+      "queue_p95_ms": 277.81,
+      "queue_max_ms": 277.84,
+      "wall_ms": 543.84,
+      "p0_queue_avg": 184.98,
+      "p1_queue_avg": 126.26,
+      "all_pass": true
+    },
+    {
+      "scenario": "priority",
+      "pool": "tiered",
+      "rounds": 3,
+      "requests": 72,
+      "done": 72,
+      "cancelled": 0,
+      "non_retryable_fail": 0,
+      "final_fail": 0,
+      "retried_reqs": 0.0,
+      "rst_sent": 0,
+      "conns_created": 4,
+      "conns_killed": 0,
+      "blast_radius": 0.0,
+      "blast_non_retryable": 0.0,
+      "queue_avg_ms": 135.65,
+      "queue_p95_ms": 267.25,
+      "queue_max_ms": 532.35,
+      "wall_ms": 796.44,
+      "p0_queue_avg": 11.56,
+      "p1_queue_avg": 160.47,
+      "all_pass": true
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "high-mux",
+      "rounds": 3,
+      "requests": 48,
+      "done": 41,
+      "cancelled": 0,
+      "non_retryable_fail": 7,
+      "final_fail": 0,
+      "retried_reqs": 25.0,
+      "rst_sent": 0,
+      "conns_created": 2,
+      "conns_killed": 1,
+      "blast_radius": 32.0,
+      "blast_non_retryable": 7.0,
+      "queue_avg_ms": 2.72,
+      "queue_p95_ms": 9.81,
+      "queue_max_ms": 18.59,
+      "wall_ms": 525.09,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 2.71,
+      "all_pass": true
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "tiered",
+      "rounds": 3,
+      "requests": 48,
+      "done": 43,
+      "cancelled": 0,
+      "non_retryable_fail": 5,
+      "final_fail": 0,
+      "retried_reqs": 3.0,
+      "rst_sent": 0,
+      "conns_created": 5,
+      "conns_killed": 1,
+      "blast_radius": 8.0,
+      "blast_non_retryable": 5.0,
+      "queue_avg_ms": 44.24,
+      "queue_p95_ms": 175.33,
+      "queue_max_ms": 175.45,
+      "wall_ms": 849.62,
+      "p0_queue_avg": null,
+      "p1_queue_avg": 44.23,
+      "all_pass": true
+    }
+  ],
+  "raw": [
+    {
+      "scenario": "baseline",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "high-mux",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 3.64,
+        "queue_p50_ms": 1.28,
+        "queue_p95_ms": 12.71,
+        "queue_max_ms": 14.3,
+        "total_p95_ms": 164.77,
+        "wall_ms": 203.34,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 3.64
+      },
+      "server": {
+        "connections": 1,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "baseline",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "tiered",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 4.78,
+        "queue_p50_ms": 0.93,
+        "queue_p95_ms": 15.92,
+        "queue_max_ms": 17.51,
+        "total_p95_ms": 164.08,
+        "wall_ms": 214.47,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 4.78
+      },
+      "server": {
+        "connections": 4,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 28
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "high-mux",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 11,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.69,
+        "queue_p50_ms": 0.68,
+        "queue_p95_ms": 0.77,
+        "queue_max_ms": 0.77,
+        "total_p95_ms": 177.73,
+        "wall_ms": 181.45,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.69
+      },
+      "server": {
+        "connections": 1,
+        "requests": 32,
+        "rst_received": 11,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=0 inflight=11"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=11 client_rst=11 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "tiered",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 9,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 8.81,
+        "queue_p50_ms": 0.61,
+        "queue_p95_ms": 0.64,
+        "queue_max_ms": 136.94,
+        "total_p95_ms": 180.48,
+        "wall_ms": 297.1,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 8.81
+      },
+      "server": {
+        "connections": 4,
+        "requests": 30,
+        "rst_received": 9,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 28
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=2 inflight=9"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=9 client_rst=9 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "high-mux",
+        "requests": 48,
+        "done": 41,
+        "cancelled": 0,
+        "non_retryable_fail": 7,
+        "final_fail": 0,
+        "retried_reqs": 25,
+        "retry_attempts": 25,
+        "rst_sent": 0,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 32,
+        "blast_non_retryable": 7,
+        "queue_avg_ms": 2.68,
+        "queue_p50_ms": 0.63,
+        "queue_p95_ms": 9.71,
+        "queue_max_ms": 18.3,
+        "total_p95_ms": 523.61,
+        "wall_ms": 524.35,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 2.68
+      },
+      "server": {
+        "connections": 2,
+        "requests": 73,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=7 want>=7"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=32"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "tiered",
+        "requests": 48,
+        "done": 43,
+        "cancelled": 0,
+        "non_retryable_fail": 5,
+        "final_fail": 0,
+        "retried_reqs": 3,
+        "retry_attempts": 3,
+        "rst_sent": 0,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 8,
+        "blast_non_retryable": 5,
+        "queue_avg_ms": 43.99,
+        "queue_p50_ms": 0.54,
+        "queue_p95_ms": 174.47,
+        "queue_max_ms": 174.56,
+        "total_p95_ms": 522.99,
+        "wall_ms": 848.72,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 43.99
+      },
+      "server": {
+        "connections": 5,
+        "requests": 51,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 30
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=5 want>=5"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=8"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "high-mux",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 136.03,
+        "queue_p50_ms": 184.98,
+        "queue_p95_ms": 277.67,
+        "queue_max_ms": 277.7,
+        "total_p95_ms": 542.67,
+        "wall_ms": 543.72,
+        "p0_queue_avg": 184.98,
+        "p1_queue_avg": 126.24
+      },
+      "server": {
+        "connections": 1,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "tiered",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 135.32,
+        "queue_p50_ms": 22.8,
+        "queue_p95_ms": 266.39,
+        "queue_max_ms": 531.12,
+        "total_p95_ms": 531.09,
+        "wall_ms": 795.0,
+        "p0_queue_avg": 11.76,
+        "p1_queue_avg": 160.03
+      },
+      "server": {
+        "connections": 4,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "high-mux",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 21,
+        "retry_attempts": 21,
+        "rst_sent": 2,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 21,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.65,
+        "queue_p50_ms": 0.08,
+        "queue_p95_ms": 4.4,
+        "queue_max_ms": 7.11,
+        "total_p95_ms": 99.18,
+        "wall_ms": 134.2,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.65
+      },
+      "server": {
+        "connections": 2,
+        "requests": 56,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "tiered",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 6,
+        "retry_attempts": 6,
+        "rst_sent": 2,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 6,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.67,
+        "queue_p50_ms": 0.08,
+        "queue_p95_ms": 0.33,
+        "queue_max_ms": 11.06,
+        "total_p95_ms": 91.26,
+        "wall_ms": 125.43,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.67
+      },
+      "server": {
+        "connections": 5,
+        "requests": 42,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 26
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "baseline",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "high-mux",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 2.89,
+        "queue_p50_ms": 0.83,
+        "queue_p95_ms": 11.79,
+        "queue_max_ms": 11.81,
+        "total_p95_ms": 160.72,
+        "wall_ms": 181.85,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 2.89
+      },
+      "server": {
+        "connections": 1,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "baseline",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "tiered",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 4.72,
+        "queue_p50_ms": 0.73,
+        "queue_p95_ms": 17.56,
+        "queue_max_ms": 19.99,
+        "total_p95_ms": 160.04,
+        "wall_ms": 193.18,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 4.72
+      },
+      "server": {
+        "connections": 4,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 28
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "high-mux",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 11,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.67,
+        "queue_p50_ms": 0.65,
+        "queue_p95_ms": 0.74,
+        "queue_max_ms": 0.78,
+        "total_p95_ms": 177.02,
+        "wall_ms": 182.38,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.67
+      },
+      "server": {
+        "connections": 1,
+        "requests": 32,
+        "rst_received": 11,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=0 inflight=11"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=11 client_rst=11 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "tiered",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 10,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 10.45,
+        "queue_p50_ms": 0.9,
+        "queue_p95_ms": 60.44,
+        "queue_max_ms": 125.63,
+        "total_p95_ms": 179.05,
+        "wall_ms": 305.2,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 10.45
+      },
+      "server": {
+        "connections": 4,
+        "requests": 31,
+        "rst_received": 10,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 29
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=1 inflight=10"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=10 client_rst=10 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "high-mux",
+        "requests": 48,
+        "done": 41,
+        "cancelled": 0,
+        "non_retryable_fail": 7,
+        "final_fail": 0,
+        "retried_reqs": 25,
+        "retry_attempts": 25,
+        "rst_sent": 0,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 32,
+        "blast_non_retryable": 7,
+        "queue_avg_ms": 2.81,
+        "queue_p50_ms": 0.79,
+        "queue_p95_ms": 9.91,
+        "queue_max_ms": 18.85,
+        "total_p95_ms": 524.24,
+        "wall_ms": 524.89,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 2.81
+      },
+      "server": {
+        "connections": 2,
+        "requests": 73,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=7 want>=7"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=32"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "tiered",
+        "requests": 48,
+        "done": 43,
+        "cancelled": 0,
+        "non_retryable_fail": 5,
+        "final_fail": 0,
+        "retried_reqs": 3,
+        "retry_attempts": 3,
+        "rst_sent": 0,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 8,
+        "blast_non_retryable": 5,
+        "queue_avg_ms": 44.77,
+        "queue_p50_ms": 0.65,
+        "queue_p95_ms": 177.17,
+        "queue_max_ms": 177.27,
+        "total_p95_ms": 522.02,
+        "wall_ms": 851.72,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 44.77
+      },
+      "server": {
+        "connections": 5,
+        "requests": 51,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 30
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=5 want>=5"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=8"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "high-mux",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 135.68,
+        "queue_p50_ms": 184.37,
+        "queue_p95_ms": 277.11,
+        "queue_max_ms": 277.13,
+        "total_p95_ms": 542.26,
+        "wall_ms": 543.37,
+        "p0_queue_avg": 184.35,
+        "p1_queue_avg": 125.95
+      },
+      "server": {
+        "connections": 1,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "tiered",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 135.18,
+        "queue_p50_ms": 22.63,
+        "queue_p95_ms": 266.01,
+        "queue_max_ms": 530.19,
+        "total_p95_ms": 530.52,
+        "wall_ms": 794.22,
+        "p0_queue_avg": 11.65,
+        "p1_queue_avg": 159.89
+      },
+      "server": {
+        "connections": 4,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "high-mux",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 19,
+        "retry_attempts": 19,
+        "rst_sent": 2,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 18,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.92,
+        "queue_p50_ms": 0.1,
+        "queue_p95_ms": 7.0,
+        "queue_max_ms": 9.11,
+        "total_p95_ms": 91.95,
+        "wall_ms": 137.1,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.92
+      },
+      "server": {
+        "connections": 2,
+        "requests": 55,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "tiered",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 8,
+        "retry_attempts": 8,
+        "rst_sent": 2,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 8,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.92,
+        "queue_p50_ms": 0.12,
+        "queue_p95_ms": 8.2,
+        "queue_max_ms": 10.77,
+        "total_p95_ms": 92.1,
+        "wall_ms": 136.43,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.92
+      },
+      "server": {
+        "connections": 5,
+        "requests": 44,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 27
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "baseline",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "high-mux",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 3.15,
+        "queue_p50_ms": 0.76,
+        "queue_p95_ms": 12.79,
+        "queue_max_ms": 13.18,
+        "total_p95_ms": 167.4,
+        "wall_ms": 198.71,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 3.15
+      },
+      "server": {
+        "connections": 1,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "baseline",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "baseline",
+        "pool": "tiered",
+        "requests": 40,
+        "done": 40,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 4.67,
+        "queue_p50_ms": 0.76,
+        "queue_p95_ms": 17.62,
+        "queue_max_ms": 19.23,
+        "total_p95_ms": 166.96,
+        "wall_ms": 199.33,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 4.67
+      },
+      "server": {
+        "connections": 4,
+        "requests": 40,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 28
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=40/40"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "high-mux",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 11,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 1.0,
+        "queue_p50_ms": 1.01,
+        "queue_p95_ms": 1.07,
+        "queue_max_ms": 1.13,
+        "total_p95_ms": 171.81,
+        "wall_ms": 175.97,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 1.0
+      },
+      "server": {
+        "connections": 1,
+        "requests": 32,
+        "rst_received": 11,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=0 inflight=11"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=11 client_rst=11 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "cancel",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "cancel",
+        "pool": "tiered",
+        "requests": 32,
+        "done": 21,
+        "cancelled": 11,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 10,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 10.58,
+        "queue_p50_ms": 0.74,
+        "queue_p95_ms": 60.38,
+        "queue_max_ms": 133.73,
+        "total_p95_ms": 174.97,
+        "wall_ms": 281.52,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 10.58
+      },
+      "server": {
+        "connections": 4,
+        "requests": 31,
+        "rst_received": 10,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 29
+      },
+      "assertions": [
+        {
+          "name": "取消数与预期一致",
+          "pass": true,
+          "detail": "cancelled=11 expected=11"
+        },
+        {
+          "name": "未取消的请求全部成功",
+          "pass": true,
+          "detail": "done=21"
+        },
+        {
+          "name": "取消只分两类：排队取消(无帧) + 在途取消(恰一个RST)",
+          "pass": true,
+          "detail": "queued=1 inflight=10"
+        },
+        {
+          "name": "在途取消与服务端 RST 计数一致且连接未被隔离",
+          "pass": true,
+          "detail": "srv_rst=10 client_rst=10 killed=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "high-mux",
+        "requests": 48,
+        "done": 41,
+        "cancelled": 0,
+        "non_retryable_fail": 7,
+        "final_fail": 0,
+        "retried_reqs": 25,
+        "retry_attempts": 25,
+        "rst_sent": 0,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 32,
+        "blast_non_retryable": 7,
+        "queue_avg_ms": 2.66,
+        "queue_p50_ms": 0.59,
+        "queue_p95_ms": 9.8,
+        "queue_max_ms": 18.61,
+        "total_p95_ms": 525.05,
+        "wall_ms": 526.02,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 2.66
+      },
+      "server": {
+        "connections": 2,
+        "requests": 73,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=7 want>=7"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=32"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "proto_err",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "proto_err",
+        "pool": "tiered",
+        "requests": 48,
+        "done": 43,
+        "cancelled": 0,
+        "non_retryable_fail": 5,
+        "final_fail": 0,
+        "retried_reqs": 3,
+        "retry_attempts": 3,
+        "rst_sent": 0,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 8,
+        "blast_non_retryable": 5,
+        "queue_avg_ms": 43.95,
+        "queue_p50_ms": 0.51,
+        "queue_p95_ms": 174.36,
+        "queue_max_ms": 174.52,
+        "total_p95_ms": 522.54,
+        "wall_ms": 848.41,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 43.95
+      },
+      "server": {
+        "connections": 5,
+        "requests": 51,
+        "rst_received": 0,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 23,
+        "active_streams_max": 30
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "故障后的排队请求全部在重建连接上重试成功",
+          "pass": true,
+          "detail": "late states=['done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done', 'done']"
+        },
+        {
+          "name": "已收 DATA 的在途请求给出不可重试独立结果",
+          "pass": true,
+          "detail": "non_retryable=5 want>=5"
+        },
+        {
+          "name": "故障波及面：高复用=全部在途流，分片=单 lane 容量",
+          "pass": true,
+          "detail": "blast=8"
+        },
+        {
+          "name": "不可重试请求 attempts==1（从未被静默重试）",
+          "pass": true,
+          "detail": "non-retryable request was retried"
+        },
+        {
+          "name": "不可重试请求保留已收到的部分数据",
+          "pass": true,
+          "detail": "partial data lost"
+        },
+        {
+          "name": "最终失败仅可能来自重试用尽（排队请求默认应恢复）",
+          "pass": true,
+          "detail": "final_fail=0"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "high-mux",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 1,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 136.42,
+        "queue_p50_ms": 185.61,
+        "queue_p95_ms": 278.66,
+        "queue_max_ms": 278.68,
+        "total_p95_ms": 543.3,
+        "wall_ms": 544.43,
+        "p0_queue_avg": 185.62,
+        "p1_queue_avg": 126.58
+      },
+      "server": {
+        "connections": 1,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "priority",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "priority",
+        "pool": "tiered",
+        "requests": 72,
+        "done": 72,
+        "cancelled": 0,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 0,
+        "retry_attempts": 0,
+        "rst_sent": 0,
+        "conns_created": 4,
+        "conns_killed": 0,
+        "blast_radius": 0,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 136.45,
+        "queue_p50_ms": 21.96,
+        "queue_p95_ms": 269.34,
+        "queue_max_ms": 535.73,
+        "total_p95_ms": 535.51,
+        "wall_ms": 800.1,
+        "p0_queue_avg": 11.27,
+        "p1_queue_avg": 161.49
+      },
+      "server": {
+        "connections": 4,
+        "requests": 72,
+        "rst_received": 0,
+        "killed_connections": 0,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "所有请求成功完成",
+          "pass": true,
+          "detail": "done=72/72"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "high-mux",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "high-mux",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 18,
+        "retry_attempts": 18,
+        "rst_sent": 2,
+        "conns_created": 2,
+        "conns_killed": 1,
+        "blast_radius": 18,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.96,
+        "queue_p50_ms": 0.07,
+        "queue_p95_ms": 6.87,
+        "queue_max_ms": 8.84,
+        "total_p95_ms": 100.74,
+        "wall_ms": 124.59,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.96
+      },
+      "server": {
+        "connections": 2,
+        "requests": 54,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 32
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=2"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    },
+    {
+      "scenario": "mixed_stress",
+      "pool": "tiered",
+      "metrics": {
+        "scenario": "mixed_stress",
+        "pool": "tiered",
+        "requests": 36,
+        "done": 34,
+        "cancelled": 2,
+        "non_retryable_fail": 0,
+        "final_fail": 0,
+        "retried_reqs": 7,
+        "retry_attempts": 7,
+        "rst_sent": 2,
+        "conns_created": 5,
+        "conns_killed": 1,
+        "blast_radius": 7,
+        "blast_non_retryable": 0,
+        "queue_avg_ms": 0.99,
+        "queue_p50_ms": 0.13,
+        "queue_p95_ms": 8.29,
+        "queue_max_ms": 13.11,
+        "total_p95_ms": 90.88,
+        "wall_ms": 124.78,
+        "p0_queue_avg": null,
+        "p1_queue_avg": 0.99
+      },
+      "server": {
+        "connections": 5,
+        "requests": 43,
+        "rst_received": 2,
+        "killed_connections": 1,
+        "garbage_bytes_sent": 0,
+        "active_streams_max": 28
+      },
+      "assertions": [
+        {
+          "name": "恰好 1 条连接被隔离",
+          "pass": true,
+          "detail": "killed=1"
+        },
+        {
+          "name": "故障连接已被重建（created >= 初始 + 1）",
+          "pass": true,
+          "detail": "created=5"
+        },
+        {
+          "name": "取消数不超过预期（部分取消可能发生在连接故障瞬间）",
+          "pass": true,
+          "detail": "cancelled=2 expected<=4"
+        },
+        {
+          "name": "除取消/故障分流外无意外失败",
+          "pass": true,
+          "detail": "accounting mismatch"
+        },
+        {
+          "name": "成功响应数据完整（乱序片段重组正确）",
+          "pass": true,
+          "detail": "bad=[]"
+        },
+        {
+          "name": "取消与成功状态不冲突",
+          "pass": true,
+          "detail": "conflict=[]"
+        }
+      ]
+    }
+  ]
+}
